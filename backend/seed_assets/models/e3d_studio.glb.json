@@ -1,0 +1,148 @@
+{
+  "variant": "studio",
+  "label": "Studio apartment",
+  "width": 8,
+  "depth": 7,
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Dnevna soba",
+      "type": "living",
+      "floor": 0,
+      "width": 4.4,
+      "depth": 4.2,
+      "area": 18.5
+    },
+    {
+      "id": "kitchen",
+      "name": "Kuhinja",
+      "type": "kitchen",
+      "floor": 0,
+      "width": 2.6,
+      "depth": 3.4,
+      "area": 8.8
+    },
+    {
+      "id": "hall",
+      "name": "Hodnik",
+      "type": "hallway",
+      "floor": 0,
+      "width": 2,
+      "depth": 2,
+      "area": 4
+    },
+    {
+      "id": "bath",
+      "name": "Kupatilo",
+      "type": "bathroom",
+      "floor": 0,
+      "width": 2.4,
+      "depth": 2.2,
+      "area": 5.3
+    },
+    {
+      "id": "balcony",
+      "name": "Balkon",
+      "type": "balcony",
+      "floor": 0,
+      "width": 3,
+      "depth": 1.8,
+      "area": 5.4
+    }
+  ],
+  "cameras": [
+    {
+      "id": "living_main",
+      "room": "living",
+      "position": [
+        -1.2,
+        1.55,
+        -1.6
+      ],
+      "target": [
+        1.2,
+        1.1,
+        1.6
+      ]
+    },
+    {
+      "id": "kitchen_main",
+      "room": "kitchen",
+      "position": [
+        -2.8,
+        1.5,
+        1.2
+      ],
+      "target": [
+        2.4,
+        1,
+        -0.8
+      ]
+    },
+    {
+      "id": "bath_main",
+      "room": "bath",
+      "position": [
+        -1.6,
+        1.5,
+        1
+      ],
+      "target": [
+        -3.4,
+        1,
+        -2.4
+      ]
+    },
+    {
+      "id": "balcony_main",
+      "room": "balcony",
+      "position": [
+        -2,
+        1.5,
+        2.6
+      ],
+      "target": [
+        2.4,
+        1.2,
+        3.6
+      ]
+    }
+  ],
+  "floorPlan": [
+    {
+      "id": "living",
+      "x": 0,
+      "y": 0,
+      "width": 4.6,
+      "height": 5
+    },
+    {
+      "id": "kitchen",
+      "x": 4.6,
+      "y": 0,
+      "width": 2.6,
+      "height": 4
+    },
+    {
+      "id": "hall",
+      "x": 4.6,
+      "y": 4,
+      "width": 2.6,
+      "height": 1.8
+    },
+    {
+      "id": "bath",
+      "x": 0,
+      "y": 5,
+      "width": 4,
+      "height": 2
+    },
+    {
+      "id": "balcony",
+      "x": 4,
+      "y": 5,
+      "width": 4,
+      "height": 2
+    }
+  ]
+}

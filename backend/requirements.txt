@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+email-validator
+pillow
+python-multipart
+pytest
+pytest-asyncio
+httpx

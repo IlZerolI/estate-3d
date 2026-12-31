@@ -1,0 +1,254 @@
+{
+  "variant": "three_bed",
+  "label": "Three-bedroom apartment",
+  "width": 13,
+  "depth": 10,
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Dnevna soba",
+      "type": "living",
+      "floor": 0,
+      "width": 6,
+      "depth": 5,
+      "area": 30
+    },
+    {
+      "id": "kitchen",
+      "name": "Kuhinja i doručak",
+      "type": "kitchen",
+      "floor": 0,
+      "width": 4,
+      "depth": 4.6,
+      "area": 18.4
+    },
+    {
+      "id": "hall",
+      "name": "Hodnik",
+      "type": "hallway",
+      "floor": 0,
+      "width": 3,
+      "depth": 3.6,
+      "area": 10.8
+    },
+    {
+      "id": "bed1",
+      "name": "Glavna spavaća soba",
+      "type": "bedroom",
+      "floor": 0,
+      "width": 4.6,
+      "depth": 4.2,
+      "area": 19.3
+    },
+    {
+      "id": "bed2",
+      "name": "Spavaća soba 2",
+      "type": "bedroom",
+      "floor": 0,
+      "width": 3.8,
+      "depth": 3.6,
+      "area": 13.7
+    },
+    {
+      "id": "bed3",
+      "name": "Spavaća soba 3",
+      "type": "bedroom",
+      "floor": 0,
+      "width": 3.4,
+      "depth": 3.2,
+      "area": 10.9
+    },
+    {
+      "id": "bath1",
+      "name": "Kupatilo 1",
+      "type": "bathroom",
+      "floor": 0,
+      "width": 3.4,
+      "depth": 3,
+      "area": 10.2
+    },
+    {
+      "id": "bath2",
+      "name": "Kupatilo 2",
+      "type": "bathroom",
+      "floor": 0,
+      "width": 2.8,
+      "depth": 2.6,
+      "area": 7.3
+    },
+    {
+      "id": "balcony",
+      "name": "Balkon",
+      "type": "balcony",
+      "floor": 0,
+      "width": 5,
+      "depth": 2.2,
+      "area": 11
+    }
+  ],
+  "cameras": [
+    {
+      "id": "living_main",
+      "room": "living",
+      "position": [
+        -3,
+        1.55,
+        -2.2
+      ],
+      "target": [
+        3.2,
+        1.1,
+        2.4
+      ]
+    },
+    {
+      "id": "kitchen_main",
+      "room": "kitchen",
+      "position": [
+        -5.6,
+        1.5,
+        3
+      ],
+      "target": [
+        4.2,
+        1,
+        -2
+      ]
+    },
+    {
+      "id": "bed1_main",
+      "room": "bed1",
+      "position": [
+        -3,
+        1.5,
+        -3.2
+      ],
+      "target": [
+        2.4,
+        1,
+        2.2
+      ]
+    },
+    {
+      "id": "bed2_main",
+      "room": "bed2",
+      "position": [
+        -7,
+        1.5,
+        -1.2
+      ],
+      "target": [
+        -1,
+        1,
+        2.4
+      ]
+    },
+    {
+      "id": "bed3_main",
+      "room": "bed3",
+      "position": [
+        -8.6,
+        1.5,
+        2.2
+      ],
+      "target": [
+        -3.4,
+        1,
+        -2
+      ]
+    },
+    {
+      "id": "bath1_main",
+      "room": "bath1",
+      "position": [
+        -6.2,
+        1.5,
+        2.8
+      ],
+      "target": [
+        -1.2,
+        1,
+        -2.6
+      ]
+    },
+    {
+      "id": "balcony_main",
+      "room": "balcony",
+      "position": [
+        4,
+        1.5,
+        4.2
+      ],
+      "target": [
+        5.4,
+        1.2,
+        -2.6
+      ]
+    }
+  ],
+  "floorPlan": [
+    {
+      "id": "living",
+      "x": 0,
+      "y": 0,
+      "width": 6,
+      "height": 5
+    },
+    {
+      "id": "kitchen",
+      "x": 6,
+      "y": 0,
+      "width": 4,
+      "height": 4.6
+    },
+    {
+      "id": "hall",
+      "x": 10,
+      "y": 0,
+      "width": 3,
+      "height": 4
+    },
+    {
+      "id": "bed1",
+      "x": 0,
+      "y": 5,
+      "width": 4.6,
+      "height": 4.2
+    },
+    {
+      "id": "bed2",
+      "x": 4.6,
+      "y": 5,
+      "width": 3.8,
+      "height": 3.6
+    },
+    {
+      "id": "bed3",
+      "x": 8.4,
+      "y": 5,
+      "width": 3.4,
+      "height": 3.2
+    },
+    {
+      "id": "bath1",
+      "x": 6,
+      "y": 4.6,
+      "width": 3.4,
+      "height": 3
+    },
+    {
+      "id": "bath2",
+      "x": 9.4,
+      "y": 4.6,
+      "width": 2.8,
+      "height": 2.6
+    },
+    {
+      "id": "balcony",
+      "x": 0,
+      "y": 9.2,
+      "width": 5,
+      "height": 2.2
+    }
+  ]
+}
