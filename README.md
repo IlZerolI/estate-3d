@@ -16,7 +16,7 @@ Backend (port 8000):
 cd backend
 python3 -m pip install -r requirements.txt
 python3 -m app.seed --reset
-python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000
+python3 -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
 Frontend (port 5173):
